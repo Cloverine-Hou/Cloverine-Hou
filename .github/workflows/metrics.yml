@@ -19,21 +19,10 @@ jobs:
           output_action: commit
           config_timezone: Asia/Shanghai
 
-          # 基础信息：头像、名字、加入时间、关注数、提交/仓库等统计、页脚
+          # 基础信息：头像、名字、加入时间、关注数、提交/仓库等统计、页脚（全是数字，不含仓库名）
           base: header, activity, community, repositories, metadata
 
           # 语言占比（默认只统计你自己的非 fork 仓库）
           plugin_languages: yes
 
-          # 最近活动
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
-
-          # 你最近 star 的仓库
-          plugin_stars: yes
-          plugin_stars_limit: 4
-
-          # 仓库列表
-          plugin_repositories: yes
-          plugin_repositories_featured: BlogWebsite, Computer-Science-and-Technology-2604, FTM-New-KubeJS, FTM-the-New-Age-Reborn, ToggledPickup-1.21.1NeoForge
+          # 不要加 plugin_activity / plugin_stars / plugin_repositories：它们的模板会渲染仓库名
